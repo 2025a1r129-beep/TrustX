@@ -1,9 +1,5 @@
 # TrustX
 
-### AI-Assisted Fake Review Detection & Fraud Network Intelligence Platform
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-TrustX-6C63FF?style=for-the-badge](https://img.shields.io/badge/Project-TrustX-6C63FF?style=for-the-badge)" alt="TrustX"/>   \<img src="[https://img.shields.io/badge/Python-Backend-blue?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-Backend-blue?style=for-the-badge\&logo=python)" alt="Python"/>   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react)" alt="React"/>   \<img src="[https://img.shields.io/badge/Status-Project_Repository-success?style=for-the-badge](https://img.shields.io/badge/Status-Project_Repository-success?style=for-the-badge)" alt="Project status"/> \</p>
-
 ## Overview
 
 **TrustX** is a full-stack AI and cybersecurity investigation platform designed to identify suspicious online review activity through multiple analytical signals.
@@ -183,22 +179,6 @@ For complete prerequisites, environment configuration, database setup, and start
 The repository includes a Windows startup helper named `start_trustx.ps1`.
 
 Do not commit real `.env` files, API keys, passwords, or private datasets.
-
-## Screenshots and Demo
-
-Application screenshots and demonstration material can be added here.
-
-Suggested screenshots:
-
-- Landing Page
-- Main Dashboard
-- Review Analysis
-- Reviewer Intelligence
-- Fraud Network
-- Investigation Centre
-- Trust Analytics
-
-> Add genuine screenshots from the running TrustX application. Do not use placeholder images as actual project results.
 
 ## Testing and Evaluation
 
