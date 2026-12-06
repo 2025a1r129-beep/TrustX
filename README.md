@@ -227,8 +227,8 @@ No unverified accuracy or performance figures are claimed in this README.
 
 **Project: TrustX**
 
-- Team Member 1: [Add Name]
-- Team Member 2: [Add Name]
+- Team Member 1: [Piyush Baloria(2025a1r129)]
+- Team Member 2: [Mohammad Umar(2025a1r137)]
 
 ## License
 
