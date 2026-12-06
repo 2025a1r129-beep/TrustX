@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local PostgreSQL portable cluster & uploads
+.pgdata/
+.runtime/
+backend/uploads/
+backend/artifacts/*.joblib
+backend/artifacts/*.json
+
+# OS
+.DS_Store
+Thumbs.db
